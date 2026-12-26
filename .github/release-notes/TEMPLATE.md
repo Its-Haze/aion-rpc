@@ -13,6 +13,10 @@ Shape of a highlight: heading, one line saying why anyone cares, then bullets
 for the specifics. Don't write a paragraph per change, and don't pad the
 bullets. Three honest ones beat five with filler.
 
+Keep it short: four or five highlights at most, and skip the bullets when one
+line says it. Write it like you'd tell a friend on Discord. Headings say what
+the thing does, no slogans.
+
 Emoji: one per #### heading, and nowhere else. Never on a bullet. A row of
 emoji-headed bullets reads as generated rather than written.
 

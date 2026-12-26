@@ -40,7 +40,9 @@ emoji policy before writing anything.
    - `### Highlights`: features and improvements, each its own `#### Title`,
      then one line on why someone would care, then a bullet list of the
      specifics. Don't write a paragraph per change, and don't pad the
-     bullets. Three honest ones beat five with filler.
+     bullets. Four or five highlights at most, zero to two bullets each.
+     Headings say what the thing does. No slogans ("Your character, your
+     zone, your run") and no "X does this. Ours does that." setups.
    - `### Bug Fixes`: a terse bullet list, one line per fix.
 5. **Match the tone**: direct and specific, not promotional. State what
    changed and what it does for the person using the app. No filler
