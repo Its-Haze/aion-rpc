@@ -23,19 +23,19 @@
 
 </div>
 
-Aion RPC shows your friends what you're really doing in Aion 2: your character, your class,
-the zone or dungeon you're in and how long you've been there.
+Aion RPC puts your Aion 2 character on your Discord profile, with your class, your level and where you are in the game.
+You choose what it shows.
 
-> **Also playing League or Valorant?** [League RPC](https://github.com/Its-Haze/league-rpc) and [Valorant RPC](https://github.com/Its-Haze/valorant-rpc) are built on the same foundations, and all three run side by side.
+> **Also playing League or Valorant?** [League RPC](https://github.com/Its-Haze/league-rpc) and [Valorant RPC](https://github.com/Its-Haze/valorant-rpc) work the same way, and you can run all three at once.
 
 ---
 
 ## What you can change
 
-- **Your own look.** Click a part of your status and pick what it shows, from choices that look the way Discord will show them.
-- **Text.** Write your own lines, and different ones for raids, the Abyss or the arena.
-- **Privacy.** Show everything, hide whatever points to you, or show only that you're in a dungeon.
-- **Characters.** Add each one you play. The status follows when you switch.
+- **Pictures and text.** Click on any part of the status in the app and pick what you want there.
+- **Your own text.** You can write the lines yourself, and use different ones for raids, the Abyss and the arena.
+- **Privacy.** You can hide your name, or hide everything except what you're doing, like being in a dungeon.
+- **Characters.** Your characters get added when you play them. If you switch character, the status switches too.
 
 ---
 
@@ -60,16 +60,18 @@ Otherwise go to **About** → **Check for updates** and install from there.
 ## ❓ FAQ
 
 ### 🚫 Does it touch the game?
-No. It reads the log file Aion 2 already writes and checks whether the game is running. It never opens the game's process, reads its memory, injects anything or changes a file. I can't speak for NCSOFT's rules, so read those if you want to be certain. It's an independent open-source project, not affiliated with NCSOFT. The Aion 2 artwork belongs to them.
+Nope! It reads the log file that Aion 2 writes, and checks if the game is running. It doesn't read the game's memory, inject anything or change any files. I can't promise what NCSOFT thinks about it though, so check their rules if you're worried. This is an independent open-source project and isn't affiliated with NCSOFT. The Aion 2 artwork belongs to them.
 
 ### 🛡️ Is this a virus? Why is Windows warning me?
 No, and because it isn't code-signed. A certificate costs $100 a year, which is hard to justify for a free project, so Windows distrusts an installer it hasn't seen before. Click **More info**, then **Run anyway**, and whitelist it if Defender gets loud. The entire source code is public on GitHub, so review it or build it yourself.
 
 ### 🎭 How does it know which character I'm on?
-The log says that a character was picked but not which one, so the app looks at which character's settings file the game reads at that moment. Steam keeps one for each character, and the app only looks at when it was last read, never inside. If that says nothing, it looks for a portrait the game saved at the same moment. If neither does, a login shows the character you played last, which one click changes, and a switch in game asks. New characters are added by themselves the first time you play them, and one you remove stays removed. No other program is needed.
+The log says when you pick a character, but not which one. So the app checks which character's settings file the game just opened. It only looks at when the file was opened, not what's in it. If that doesn't work, it checks if the game just saved a portrait.
+
+If it still can't tell, it shows the last character you played when you log in, and you can change it with one click. If you switched character while playing, it asks you. If you remove a character from the app, it won't be added again.
 
 ### 🌍 What leaves my PC?
-Your status goes to Discord, with only what your privacy setting allows. Character names are looked up on the official Aion 2 site, which you can turn off. The app asks GitHub for updates. That's all.
+Your status goes to Discord, without the things you've hidden. The app looks up your character's name on the official Aion 2 site, and you can turn that off. It also checks GitHub for updates.
 
 There's a longer FAQ inside the app, under **FAQ**, for the questions you only run into once it's running.
 
