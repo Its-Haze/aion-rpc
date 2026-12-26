@@ -44,7 +44,7 @@ rule disappears from the workflow.
 Fingerprint of the embedded public key, the sha256 of its raw 32 bytes:
 
 ```
-cd2e794abb289df796cfb6087af422c4f27d4f204011a75adbc11b56cfb57303
+47f0eaf27af7ecf0afdeb0d5b64349ba4763e7502868312e41ed54edd5e788f6
 ```
 
 Reproduce it from a checkout:
