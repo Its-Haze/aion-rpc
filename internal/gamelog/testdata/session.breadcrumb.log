@@ -1,0 +1,21 @@
+[2026-12-20T14:14:30.978+0100] [3] NC Crash Reporter is initialized.(1.3.0)
+[2026-12-20T14:14:34.723+0100] [0] 1st Entry.Start
+[2026-12-20T14:14:37.399+0100] [0] Flow.PreLogin.None
+[2026-12-20T14:14:37.479+0100] [0] Flow.PrePatch.Title
+[2026-12-20T14:14:44.135+0100] [0] Registration.Login
+[2026-12-20T14:15:06.588+0100] [0] Flow.AfterPlatformLogined.None
+[2026-12-20T14:15:09.192+0100] [0] Flow.LoginToLoginServer.Logined
+[2026-12-20T14:15:13.379+0100] [0] Flow.MoveToLobbyFromLogined.Lobby
+[2026-12-20T14:15:25.705+0100] [0] Flow.SelectCharacterInLobby.LoadComplete.Map(1110)
+[2026-12-20T14:15:28.185+0100] [0] Flow.SelectCharacterInLobby.Ingame
+[2026-12-20T14:16:46.333+0100] [0] HUD.PartyDungeon.Open
+[2026-12-20T14:18:02.289+0100] [0] Flow.Teleport.LoadComplete.Map(600123)
+[2026-12-20T14:18:04.68+0100] [0] Flow.Teleport.Ingame
+[2026-12-20T14:22:10.5+0100] [0] Flow.Teleport.LoadComplete.Map(600123)
+[2026-12-20T14:22:11.100+0100] [0] Flow.Teleport.Ingame
+[2026-12-20T14:30:00.0+0100] [0] Level.Level45
+[2026-12-20T14:31:00.0+0100] [0] Flow.Reconnect.Ingame
+[2026-12-20T14:31:04.0+0100] [0] Flow.SelectCharacterInLobby.LoadComplete.Map(600123)
+[2026-12-20T14:31:06.0+0100] [0] Flow.SelectCharacterInLobby.Ingame
+[2026-12-20T14:40:00.0+0100] [0] Flow.ChangeCharacter.LoadComplete.Map(1110)
+[2026-12-20T14:40:02.0+0100] [0] Flow.ChangeCharacter.Ingame
